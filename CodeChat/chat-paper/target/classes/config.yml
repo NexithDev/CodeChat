@@ -1,0 +1,28 @@
+formats:
+  global:
+    type: line # line | parts
+    line: "%imgfix_{luckperms_prefix}% &7| &f<name>&7 » <message>"
+    parts:
+      - "%imgfix_{luckperms_prefix}% &7| <name>"
+      - "&7 » "
+      - "<message>"
+  groups:
+    # example:
+    # default:
+    #   type: line
+    #   line: "%imgfix_{luckperms_prefix}%<name>&7: <message>"
+    # staff:
+    #   type: parts
+    #   parts:
+    #     - "<gradient:#00c6ff:#0072ff>[STAFF]</gradient> "
+    #     - "%imgfix_{luckperms_prefix}%<name>"
+    #     - " &7» "
+    #     - "<message>"
+
+pm:
+  sender: "&8[&aDu &7-> &a{target}&8] &r<message>"
+  receiver: "&8[&a{source} &7-> &aDu&8] &r<message>"
+
+network:
+  # Hinweis: Netzwerk-Schalter werden nur auf dem Proxy (Waterfall) ausgewertet.
+  # Dieser Block bleibt für Dokumentationszwecke, wird vom Paper-Plugin aber nicht verwendet.

@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+WRAPPER_JAR=".mvn/wrapper/maven-wrapper.jar"
+WRAPPER_PROPERTIES=".mvn/wrapper/maven-wrapper.properties"
+MAVEN_PROJECTBASEDIR=${MAVEN_PROJECTBASEDIR:-"$(pwd -P)"}
+if [ ! -f "$WRAPPER_JAR" ]; then
+  mkdir -p .mvn/wrapper
+  PROPS_URL="$(grep -E "^wrapperUrl=" "$WRAPPER_PROPERTIES" | sed -e 's/wrapperUrl=//')"
+  curl -sL "$PROPS_URL" -o "$WRAPPER_JAR"
+fi
+exec java -cp "$WRAPPER_JAR" org.apache.maven.wrapper.MavenWrapperMain "$@"

@@ -1,0 +1,10 @@
+dev\codesucht\codechat\common\Payloads$PrivateMessageSend.class
+dev\codesucht\codechat\common\Payloads$Broadcast.class
+dev\codesucht\codechat\common\Payloads.class
+dev\codesucht\codechat\common\Payloads$ChatClear.class
+dev\codesucht\codechat\common\Bridge$MessageType.class
+dev\codesucht\codechat\common\Payloads$PrivateMessageDeliver.class
+dev\codesucht\codechat\common\Bridge.class
+dev\codesucht\codechat\common\Payloads$PrivateMessageNotFound.class
+dev\codesucht\codechat\common\Jsons.class
+dev\codesucht\codechat\common\Payloads$PrivateMessageEcho.class

@@ -1,0 +1,4 @@
+name: CodeChatProxy
+main: dev.codesucht.codechat.proxy.CodeChatProxy
+version: ${project.version}
+author: CodeSucht

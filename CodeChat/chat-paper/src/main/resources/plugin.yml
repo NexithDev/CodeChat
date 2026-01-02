@@ -1,0 +1,90 @@
+name: CodeChat
+main: dev.codesucht.codechat.paper.CodeChatPlugin
+version: ${project.version}
+api-version: 1.20
+folia-supported: true
+authors: [ CodeSucht ]
+website: https://codesucht.dev
+softdepend: [ LuckPerms, PlaceholderAPI, ItemsAdder, Vault ]
+
+commands:
+  msg:
+    usage: /msg <player> <nachricht>
+    description: Private Nachricht senden
+    aliases: [ tell, w, whisper ]
+  reply:
+    usage: /reply <nachricht>
+    description: Antworte auf die letzte private Nachricht
+    aliases: [ r ]
+  color:
+    usage: /color
+    description: Zeigt ein Buch mit Farb-Codes
+  ignore:
+    usage: /ignore <player>
+    description: Ignoriere einen Spieler
+  chatclear:
+    usage: /chatclear
+    description: Chat leeren
+  announce:
+    usage: /announce <text>
+    description: Ankündigung senden
+  codechat:
+    usage: /codechat reload
+    description: CodeChat neu laden
+  tpa:
+    usage: /tpa <player>
+    description: Sende eine Teleport-Anfrage zu einem Spieler
+  tpahere:
+    usage: /tpahere <player>
+    description: Bitte einen Spieler zu dir zu teleportieren
+  tpaccept:
+    usage: /tpaccept
+    description: Akzeptiere die letzte Teleport-Anfrage
+  tpdeny:
+    usage: /tpdeny
+    description: Lehne die letzte Teleport-Anfrage ab
+  tpcancel:
+    usage: /tpcancel
+    description: Brich deine ausgehende Teleport-Anfrage ab
+
+permissions:
+  codechat.*:
+    description: Alle Rechte
+    default: op
+    children:
+      codechat.color.legacy.*: true
+      codechat.color.hex: true
+      codechat.mm.color.*: true
+      codechat.mm.decorations.*: true
+      codechat.mm.tags.*: true
+  codechat.color.legacy.*:
+    description: Alle Legacy-Farben
+    default: op
+  codechat.color.hex:
+    description: HEX Farben nutzen
+    default: op
+  codechat.mm.color.*:
+    description: Alle MiniMessage Farben
+    default: op
+  codechat.mm.decorations.*:
+    description: Alle MiniMessage Dekorationen (bold, italic, etc.)
+    default: op
+  codechat.mm.tags.*:
+    description: Alle MiniMessage erweiterten Tags (hover, click, gradient, rainbow, etc.)
+    default: op
+  codechat.chatclear:
+    default: op
+  codechat.announce:
+    default: op
+  codechat.reload:
+    default: op
+  codechat.tpa:
+    default: true
+  codechat.tpahere:
+    default: true
+  codechat.tpaccept:
+    default: true
+  codechat.tpdeny:
+    default: true
+  codechat.tpcancel:
+    default: true

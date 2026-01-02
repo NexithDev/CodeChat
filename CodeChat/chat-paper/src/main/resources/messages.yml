@@ -1,0 +1,44 @@
+# All player-visible messages and command formats
+
+no-permission: "&cDafür hast du keine Rechte."
+player-only: "&cNur Spieler können diesen Befehl benutzen."
+player-not-found: "&cSpieler nicht gefunden."
+cannot-message-yourself: "&cDu kannst dir selbst keine Nachricht schicken."
+no-reply-target: "&cEs gibt niemanden, dem du antworten kannst."
+target-ignores-you: "&cDieser Spieler ignoriert dich."
+chat-cleared: "&7Chat von &a{who} &7geleert."
+
+announce:
+  type: parts
+  parts:
+    - "<gradient:#00c6ff:#0072ff>[ANNOUNCE]</gradient> "
+    - "<message>"
+
+# TPA messages
+tpa:
+  sent: "&aAnfrage an &e{target} &agesendet. &7(/tpcancel)"
+  received: "&e{source} &ahat sich zu dir teleportieren wollen. &7(/tpaccept /tpdeny)"
+  received_here: "&e{source} &amöchte dich zu sich teleportieren. &7(/tpaccept /tpdeny)"
+  accepted: "&aTeleport akzeptiert."
+  accepted_other: "&e{target} &ahat akzeptiert."
+  denied: "&cTeleport abgelehnt."
+  denied_other: "&e{target} &chat abgelehnt."
+  expired: "&cAnfrage abgelaufen."
+  expired_other: "&cAnfrage an &e{target} &cist abgelaufen."
+  no_request: "&cKeine offene Anfrage."
+  already_pending: "&cDu hast bereits eine offene Anfrage an &e{target}&c."
+  not_found: "&cSpieler nicht gefunden."
+  self: "&cDu kannst keine Anfrage an dich selbst schicken."
+  cancelled: "&aAnfrage abgebrochen."
+  timeout_seconds: 60
+  buttons:
+    accept_label: "<green>Annehmen</green>"
+    accept_hover: "Akzeptieren"
+    deny_label: "<red>Ablehnen</red>"
+    deny_hover: "Ablehnen"
+    cancel_label: "<red>Abbrechen</red>"
+    cancel_hover: "Abbrechen"
+
+pm:
+  sender: "&8[&aDu &7-> &a{target}&8] &r<message>"
+  receiver: "&8[&a{source} &7-> &aDu&8] &r<message>"
